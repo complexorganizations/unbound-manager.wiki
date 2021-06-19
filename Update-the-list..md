@@ -5,5 +5,5 @@ apt-get update && apt-get install gpg git golang-go screen -y
 git clone --depth 1 https://github.com/complexorganizations/unbound-manager
 cd unbound-manager && go build .
 # screen -S unbound_background_service
-# ./unbound-manager -validation=false
+# ./unbound-manager -validation=true
 ```
